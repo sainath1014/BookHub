@@ -1,0 +1,72 @@
+.bookshelves-container {
+  display: flex;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  background: white;
+  padding: 24px;
+}
+
+.books-section {
+  flex: 1;
+  padding: 32px;
+}
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search-container {
+  display: flex;
+}
+
+.books-list {
+  list-style: none;
+  padding: 0;
+}
+
+.book-card {
+  display: flex;
+  margin-bottom: 24px;
+}
+
+.book-image {
+  width: 140px;
+  height: 200px;
+  border-radius: 8px;
+}
+
+.book-details {
+  margin-left: 20px;
+}
+
+.star-icon {
+  color: #fbbf24;
+  margin: 0 6px;
+}
+
+.status {
+  color: #0284c7;
+}
+
+.active-btn {
+  color: #0284c7;
+  font-weight: bold;
+  background: none;
+  border: none;
+}
+
+.shelf-btn {
+  background: none;
+  border: none;
+}
+
+.book-link {
+  text-decoration: none;
+  color: inherit;
+}

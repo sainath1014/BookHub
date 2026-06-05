@@ -1,0 +1,56 @@
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 60px;
+  text-align: center;
+}
+
+.failure-image {
+  width: 300px;
+  max-width: 100%;
+}
+
+.failure-heading {
+  font-size: 24px;
+  color: #334155;
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+.failure-description {
+  color: #64748b;
+  font-size: 16px;
+  max-width: 450px;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.try-again-btn {
+  background-color: #0284c7;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.try-again-btn:hover {
+  opacity: 0.9;
+}
+
+@media screen and (max-width: 768px) {
+  .failure-image {
+    width: 220px;
+  }
+
+  .failure-heading {
+    font-size: 20px;
+  }
+
+  .failure-description {
+    font-size: 14px;
+  }
+}

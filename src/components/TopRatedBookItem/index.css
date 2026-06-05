@@ -1,0 +1,48 @@
+.top-rated-link {
+  text-decoration: none;
+}
+
+.top-rated-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.top-rated-image {
+  width: 180px;
+  height: 240px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.top-rated-title {
+  font-size: 16px;
+  color: #334155;
+  text-align: center;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.top-rated-author {
+  font-size: 14px;
+  color: #475569;
+  text-align: center;
+  margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+  .top-rated-image {
+    width: 120px;
+    height: 170px;
+  }
+
+  .top-rated-title {
+    font-size: 14px;
+  }
+
+  .top-rated-author {
+    font-size: 12px;
+  }
+}
